@@ -1,0 +1,50 @@
+name: Report a bug
+description: Something is broken, looks wrong or crashes
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, and what went wrong? A picture or video helps a lot, just drag it in here.
+    validations:
+      required: true
+  - type: dropdown
+    id: version
+    attributes:
+      label: Minecraft version and loader
+      options:
+        - 1.20.1 Forge
+        - 1.20.1 Fabric
+        - 1.21.1 NeoForge
+        - 1.21.1 Fabric
+        - 26.3 NeoForge
+        - 26.3 Fabric
+    validations:
+      required: true
+  - type: input
+    id: quench
+    attributes:
+      label: Quench version
+      description: You find it in the name of the file, for example 1.1.1
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options:
+        - Single player
+        - On a server
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods
+      description: Which other mods or which modpack do you use? Does it also happen with only Quench?
+  - type: textarea
+    id: log
+    attributes:
+      label: Crash report or log
+      description: Only for crashes. Drag in the newest file from the folder "crash-reports", or "logs/latest.log".
